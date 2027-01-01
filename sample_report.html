@@ -1,0 +1,123 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Accelerator execution report</title><style>
+    body{margin:auto;max-width:1100px;padding:4vw;background:#f4f6fa;color:#182c44;
+    font:16px/1.5 system-ui}h1{letter-spacing:-1px;margin:8px 0}h2{margin-top:32px}
+    small{color:#425b73}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+    article,details,div{background:white;border-radius:10px;padding:14px}strong{font-size:24px;display:block}
+    article{border-top:4px solid #00796c}div{overflow:auto}table{width:100%;border-collapse:collapse}
+    th,td{text-align:right;white-space:nowrap;padding:9px;border-bottom:1px solid #e2e8f0}
+    th:first-child,td:first-child{text-align:left}details{margin:7px 0}summary{cursor:pointer}
+    .bar{display:block;height:6px;background:#087d78;border-radius:4px;margin:8px 0}
+    .failed{border-left:5px solid #b83229}pre{white-space:pre-wrap;overflow-wrap:anywhere}
+    </style><body>
+    <small>SIMULATED DEMO / 67f9af1128eb494d81d951302ee40dda</small>
+    <h1>Workflow · COMPLETED</h1><section><article>Elapsed<strong>0.01 s</strong></article><article>Chat input<strong>400</strong></article><article>Chat output<strong>170</strong></article><article>Embedding<strong>18</strong></article><article>Reported tokens<strong>588</strong></article></section><h2>Agent performance</h2><div><table><thead><tr><th>Agent or task</th>
+    <th>Steps</th><th>Responses</th><th>Input</th><th>Output</th><th>Embedding</th>
+    <th>Avg ms / step</th><th>Failed</th></tr></thead><tbody><tr><td>Memory</td><td>1</td><td>1</td><td>0</td><td>0</td><td>18</td><td>0.01</td><td>0</td></tr><tr><td>Research Agent</td><td>2</td><td>2</td><td>200</td><td>60</td><td>0</td><td>0.01</td><td>0</td></tr><tr><td>Pitch Coach</td><td>1</td><td>1</td><td>200</td><td>110</td><td>0</td><td>0.01</td><td>0</td></tr><tr><td>File export</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0.0</td><td>0</td></tr></tbody></table></div><h2>Execution trace</h2>
+    <p>Bars compare step durations. Expand a step for review decisions, handoffs and token counts.</p><details class="finished"><summary>01 &nbsp;
+        <b>Retrieve Memory</b> · v1 · 0.01 ms · 18 tokens
+        <span class="bar" style="width:1.00%"></span></summary>
+        <pre>{
+  &quot;chat_input&quot;: 0,
+  &quot;chat_output&quot;: 0,
+  &quot;embedding&quot;: 18,
+  &quot;missing_usage&quot;: 0,
+  &quot;node&quot;: &quot;retrieve_memory&quot;,
+  &quot;agent&quot;: &quot;Memory&quot;,
+  &quot;responses&quot;: 1,
+  &quot;version&quot;: 1,
+  &quot;number&quot;: 1,
+  &quot;details&quot;: {
+    &quot;matches&quot;: 1
+  },
+  &quot;event&quot;: &quot;finished&quot;,
+  &quot;ms&quot;: 0.01,
+  &quot;tokens&quot;: 18,
+  &quot;run_id&quot;: &quot;67f9af1128eb494d81d951302ee40dda&quot;,
+  &quot;time&quot;: &quot;2026-12-14T04:30:42.933254+00:00&quot;
+}</pre></details><details class="finished"><summary>02 &nbsp;
+        <b>Research Peer Review</b> · v1 · 0.01 ms · 130 tokens
+        REVISION_REQUIRED<span class="bar" style="width:1.00%"></span></summary>
+        <pre>{
+  &quot;chat_input&quot;: 100,
+  &quot;chat_output&quot;: 30,
+  &quot;embedding&quot;: 0,
+  &quot;missing_usage&quot;: 0,
+  &quot;node&quot;: &quot;research_peer_review&quot;,
+  &quot;agent&quot;: &quot;Research Agent&quot;,
+  &quot;responses&quot;: 1,
+  &quot;version&quot;: 1,
+  &quot;number&quot;: 2,
+  &quot;details&quot;: {
+    &quot;review_status&quot;: &quot;REVISION_REQUIRED&quot;
+  },
+  &quot;event&quot;: &quot;finished&quot;,
+  &quot;ms&quot;: 0.01,
+  &quot;tokens&quot;: 130,
+  &quot;run_id&quot;: &quot;67f9af1128eb494d81d951302ee40dda&quot;,
+  &quot;time&quot;: &quot;2026-12-14T04:30:42.933897+00:00&quot;
+}</pre></details><details class="finished"><summary>03 &nbsp;
+        <b>Refine Pitch</b> · v2 · 0.01 ms · 310 tokens
+        <span class="bar" style="width:1.00%"></span></summary>
+        <pre>{
+  &quot;chat_input&quot;: 200,
+  &quot;chat_output&quot;: 110,
+  &quot;embedding&quot;: 0,
+  &quot;missing_usage&quot;: 0,
+  &quot;node&quot;: &quot;refine_pitch&quot;,
+  &quot;agent&quot;: &quot;Pitch Coach&quot;,
+  &quot;responses&quot;: 1,
+  &quot;version&quot;: 2,
+  &quot;number&quot;: 3,
+  &quot;details&quot;: {
+    &quot;revision_count&quot;: 1
+  },
+  &quot;event&quot;: &quot;finished&quot;,
+  &quot;ms&quot;: 0.01,
+  &quot;tokens&quot;: 310,
+  &quot;run_id&quot;: &quot;67f9af1128eb494d81d951302ee40dda&quot;,
+  &quot;time&quot;: &quot;2026-12-14T04:30:42.934521+00:00&quot;
+}</pre></details><details class="finished"><summary>04 &nbsp;
+        <b>Research Peer Review</b> · v2 · 0.01 ms · 130 tokens
+        APPROVED<span class="bar" style="width:1.00%"></span></summary>
+        <pre>{
+  &quot;chat_input&quot;: 100,
+  &quot;chat_output&quot;: 30,
+  &quot;embedding&quot;: 0,
+  &quot;missing_usage&quot;: 0,
+  &quot;node&quot;: &quot;research_peer_review&quot;,
+  &quot;agent&quot;: &quot;Research Agent&quot;,
+  &quot;responses&quot;: 1,
+  &quot;version&quot;: 2,
+  &quot;number&quot;: 4,
+  &quot;details&quot;: {
+    &quot;review_status&quot;: &quot;APPROVED&quot;
+  },
+  &quot;event&quot;: &quot;finished&quot;,
+  &quot;ms&quot;: 0.01,
+  &quot;tokens&quot;: 130,
+  &quot;run_id&quot;: &quot;67f9af1128eb494d81d951302ee40dda&quot;,
+  &quot;time&quot;: &quot;2026-12-14T04:30:42.934837+00:00&quot;
+}</pre></details><details class="finished"><summary>05 &nbsp;
+        <b>Save Results</b> · v2 · 0.0 ms · 0 tokens
+        <span class="bar" style="width:0.50%"></span></summary>
+        <pre>{
+  &quot;chat_input&quot;: 0,
+  &quot;chat_output&quot;: 0,
+  &quot;embedding&quot;: 0,
+  &quot;missing_usage&quot;: 0,
+  &quot;node&quot;: &quot;save_results&quot;,
+  &quot;agent&quot;: &quot;File export&quot;,
+  &quot;responses&quot;: 0,
+  &quot;version&quot;: 2,
+  &quot;number&quot;: 5,
+  &quot;details&quot;: {
+    &quot;status&quot;: &quot;COMPLETED&quot;
+  },
+  &quot;event&quot;: &quot;finished&quot;,
+  &quot;ms&quot;: 0.0,
+  &quot;tokens&quot;: 0,
+  &quot;run_id&quot;: &quot;67f9af1128eb494d81d951302ee40dda&quot;,
+  &quot;time&quot;: &quot;2026-12-14T04:30:42.935390+00:00&quot;
+}</pre></details></body></html>

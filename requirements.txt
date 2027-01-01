@@ -1,0 +1,22 @@
+# LLM Integration
+openai
+langchain-openai
+
+# Agent Orchestration
+langgraph
+langchain-core
+
+# Environment Configuration
+python-dotenv
+
+# Data Validation
+pydantic
+
+# Vector Memory
+chromadb
+
+# User Interface
+streamlit
+
+# Testing
+pytest
